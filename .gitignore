@@ -1,0 +1,24 @@
+﻿# Dataset zips (too large for GitHub)
+data_object_image_2.zip
+data_object_image_2/
+data_object_label_2.zip
+data_object_label_2/
+
+# KITTI raw images (too large)
+data/kitti/images/
+
+# Generated graph files
+data/graphs/
+
+# YOLO weights
+yolov8m.pt
+yolov8n.pt
+
+# Patch scripts
+patch_gnn.py
+patch_scene_graph.py
+
+# Python
+__pycache__/
+*.pyc
+.env
